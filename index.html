@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- KONSEP: setelah disetujui perusahaan, hapus noindex dan .konsep, lalu ubah DEMO menjadi false -->
+<meta name="robots" content="noindex,nofollow">
+<title>Tuspati Jaya | Kontraktor Fondasi dan Pemancangan Palembang</title>
+<meta name="description" content="PT Tusgoro Danapati Basunjaya (Tuspati Jaya), perusahaan konstruksi di Palembang dengan spesialisasi fondasi dan pemancangan.">
+<meta name="theme-color" content="#14202b">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+/* Konsep: potongan tanah. Yang terlihat di atas, yang menopang di bawah. */
+:root{--ink:#14202b;--muted:#4d5c69;--sky:#d9e8f2;--paper:#fff;--line:#c5d0d8;--blue:#0c62a6;--red:#cf2027}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:var(--paper);font:400 1.0625rem/1.6 Archivo,"Segoe UI",sans-serif}
+h1,h2,h3,p,ul,fieldset{margin:0;padding:0}
+h1,h2,h3{line-height:1.08;text-wrap:balance;letter-spacing:-.02em}
+h1,h2{font-stretch:112%;font-weight:750}
+h1{font-size:clamp(2.3rem,5.6vw,4.7rem)}
+h2{font-size:clamp(1.8rem,3.6vw,2.8rem)}
+h3{font-size:1.45rem}
+a{color:inherit}
+img{display:block;width:100%;object-fit:cover}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1200px,100%);margin-inline:auto;padding-inline:20px}
+.band{padding-block:clamp(60px,8vw,108px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;background:var(--red);color:#fff;font:700 1rem/1.3 Archivo,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#a9161c}
+.konsep{background:var(--ink);color:#fff;text-align:center;padding:8px 20px;font-size:.92rem}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;font-weight:750;line-height:1.2}
+.brand img{width:52px;height:53px}
+.brand small{display:block;font-weight:400;font-size:.82rem;color:var(--muted)}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:600;padding-block:10px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+.hero{background:var(--sky);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.9fr 1fr;gap:24px 56px;align-items:end;padding-block:clamp(40px,5vw,72px) 12px}
+.hero p{font-size:1.12rem;margin-bottom:20px}
+.cut{display:block;width:100%;height:clamp(260px,32vw,460px)}
+.pile{animation:drive 1.5s cubic-bezier(.3,0,.2,1) both}
+.pile:nth-child(2n){animation-delay:.18s}
+.pile:nth-child(3n){animation-delay:.34s}
+@keyframes drive{0%{transform:translateY(-150px)}30%,38%{transform:translateY(-95px)}64%,72%{transform:translateY(-42px)}100%{transform:none}}
+
+.two{display:grid;grid-template-columns:1fr 1.3fr;gap:32px 72px;align-items:start}
+.stack{display:grid;gap:18px}
+.muted{color:var(--muted)}
+.work{list-style:none;border-top:2px solid var(--ink)}
+.work li{padding:15px 0;border-bottom:1px solid var(--line);font-size:1.2rem;font-weight:600}
+.work .main{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:750;color:var(--blue);line-height:1.2}
+
+.grey{background:#edf1f4}
+.prod{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;margin-top:40px}
+.prod img{height:clamp(240px,30vw,390px);margin-bottom:20px}
+.prod p{color:var(--muted);margin-top:8px;max-width:56ch}
+.method{background:var(--ink);color:#fff}
+.method .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:36px 64px;align-items:center}
+.method p{color:#cbd6df}
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.jobs img{aspect-ratio:3/2;margin-bottom:16px}
+.jobs p{color:var(--muted);margin-top:6px}
+.clients{list-style:none;columns:3;column-gap:40px;margin-top:36px}
+.clients li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line)}
+
+.ask{background:var(--blue);color:#fff}
+.ask fieldset{border:0;min-width:0}
+.ask legend,.ask label.t{display:block;font-weight:700;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;inset:0;opacity:0}
+.chips span{display:block;padding:10px 18px;border:2px solid #ffffff90;font-weight:600}
+.chips input:checked+span{background:#fff;color:var(--blue);border-color:#fff}
+.ask :focus-visible,.chips input:focus-visible+span,footer :focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ask input[type=text]{width:100%;min-height:50px;border:0;padding:10px 14px;font:inherit;color:var(--ink);background:#fff}
+.ask .btn{background:var(--ink);justify-self:start}
+.ask .btn:hover{background:#000}
+footer{background:var(--ink);color:#fff}
+.foot{display:grid;grid-template-columns:1.2fr 1.2fr 1fr;gap:36px 56px;padding-block:clamp(48px,6vw,76px)}
+.foot h3{font-size:1.1rem;margin-bottom:10px}
+.foot p,.foot a{color:#cbd6df}
+.foot a{display:inline-block;padding-block:4px}
+#note{position:fixed;z-index:9;left:50%;bottom:20px;translate:-50% 0;width:min(440px,calc(100% - 32px));background:#fff;color:var(--ink);border:2px solid var(--ink);padding:14px 18px;font-weight:600}
+#note:empty{border:0;padding:0}
+@media(max-width:860px){
+  nav{display:none}
+  .hero .wrap,.two,.method .wrap,.prod,.foot,.jobs{grid-template-columns:1fr}
+  .clients{columns:2}
+}
+@media(max-width:520px){.clients{columns:1}.brand small{display:none}.top .wrap{gap:12px}.top .btn{padding-inline:14px;white-space:nowrap;flex:none}.brand{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pile{animation:none}}
+</style>
+</head>
+<body>
+<p class="konsep">Konsep desain, bukan situs resmi Tuspati Jaya. Tombol kontak belum aktif.</p>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#atas"><img src="assets/logo.png" alt=""><span>Tuspati Jaya<small>PT Tusgoro Danapati Basunjaya</small></span></a>
+  <nav aria-label="Menu utama"><a href="#layanan">Layanan</a><a href="#produk">Produk</a><a href="#proyek">Proyek</a><a href="#kontak">Kontak</a></nav>
+  <a class="btn" href="#tanya">Minta penawaran</a>
+</div></header>
+
+<main>
+<section class="hero" id="atas">
+  <div class="wrap">
+    <h1>Bangunan kokoh dimulai dari bawah tanah</h1>
+    <div><p>Tuspati Jaya mengerjakan fondasi, pemancangan, dan konstruksi umum dari Palembang.</p><a class="btn" href="#tanya">Ceritakan proyek Anda</a></div>
+  </div>
+  <svg class="cut" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustrasi potongan tanah dengan tiang pancang di bawah bangunan dan jembatan">
+    <path fill="#4b5f6e" d="M0 190H1440V460H0z"/>
+    <path fill="#324653" d="M0 270Q360 235 720 278T1440 262V460H0z"/>
+    <path fill="#14202b" d="M0 368Q400 335 760 372T1440 350V460H0z"/>
+    <g fill="#e3e9ed">
+      <path class="pile" d="M420 178h22v215l-11 20-11-20z"/><path class="pile" d="M500 178h22v215l-11 20-11-20z"/>
+      <path class="pile" d="M580 178h22v215l-11 20-11-20z"/><path class="pile" d="M660 178h22v215l-11 20-11-20z"/>
+      <path class="pile" d="M850 178h22v190l-11 20-11-20z"/><path class="pile" d="M990 178h22v190l-11 20-11-20z"/>
+    </g>
+    <path fill="#0c62a6" d="M400 172h302v20H400zM420 60h80v112h-80zM510 20h80v152h-80zM600 90h82v82h-82z"/>
+    <path fill="#d9e8f2" d="M432 78h56v8h-56zm0 24h56v8h-56zm0 24h56v8h-56zM522 40h56v8h-56zm0 24h56v8h-56zm0 24h56v8h-56zm0 24h56v8h-56zM612 108h58v8h-58zm0 24h58v8h-58z"/>
+    <path fill="#cf2027" d="M780 108h302v18H780z"/>
+    <path fill="#14202b" d="M846 126h30v66h-30zM986 126h30v66h-30z"/>
+  </svg>
+</section>
+
+<section class="band" id="layanan"><div class="wrap two">
+  <div class="stack"><h2>Spesialis fondasi, siap untuk konstruksi umum</h2><p class="muted">Kami mengerjakan proyek besar maupun kecil, untuk pemerintah dan swasta.</p></div>
+  <ul class="work"><li class="main">Fondasi dan pemancangan</li><li>Pembukaan lahan</li><li>Pembangunan dermaga</li><li>Pabrik dan bangunan</li><li>Jalan dan jembatan</li></ul>
+</div></section>
+
+<section class="band grey" id="produk"><div class="wrap">
+  <h2>Produk beton</h2>
+  <div class="prod">
+    <article><img src="assets/mini-pile.jpg" alt="Tumpukan mini pile beton"><h3>Mini pile</h3><p>Tersedia varian segitiga dan segiempat untuk bangunan ringan, menengah, maupun berat.</p></article>
+    <article><img src="assets/panel.jpg" alt="Pagar panel beton dengan kolom"><h3>Panel dan kolom beton</h3><p>Pengganti dinding bata konvensional, dibuat dari semen, pasir, split, dan tulangan besi beton.</p></article>
+  </div>
+</div></section>
+
+<section class="band method"><div class="wrap">
+  <div class="stack"><h2>Pemancangan dengan jackhammer system</h2><p>Tiang pancang dipukul masuk ke dalam tanah. Layanan dapat disesuaikan dengan kebutuhan proyek Anda.</p></div>
+  <img src="assets/pancang.jpg" alt="Alat pancang di lokasi proyek">
+</div></section>
+
+<section class="band" id="proyek"><div class="wrap">
+  <h2>Proyek yang telah dikerjakan</h2>
+  <div class="jobs">
+    <article><img src="assets/proyek-1.jpg" alt="Alat bor di proyek Pertamina Jirak"><h3>PT Pertamina</h3><p>Borepile dan vibro, pembuatan retaining wall. Lokasi Jirak.</p></article>
+    <article><img src="assets/proyek-2.jpg" alt="Crane di proyek Sungai Baung"><h3>PT Selatan Agro Makmur Lestari</h3><p>Borepile PKS. Lokasi Sungai Baung.</p></article>
+    <article><img src="assets/proyek-3.jpg" alt="Crane mengangkat tiang pancang"><h3>PT Pertamina</h3><p>Pekerjaan pemancangan.</p></article>
+  </div>
+</div></section>
+
+<section class="band grey"><div class="wrap"><h2>Klien lainnya</h2><ul class="clients" id="klien"></ul></div></section>
+
+<section class="band ask" id="tanya"><div class="wrap two">
+  <div class="stack"><h2>Minta penawaran</h2><p>Pilih kebutuhan dan isi lokasi. Pesannya kami siapkan untuk dikirim lewat WhatsApp.</p></div>
+  <form class="stack" id="form">
+    <fieldset><legend>Kebutuhan</legend><div class="chips">
+      <label><input type="radio" name="k" value="pemancangan" checked><span>Pemancangan</span></label>
+      <label><input type="radio" name="k" value="borepile"><span>Borepile</span></label>
+      <label><input type="radio" name="k" value="mini pile"><span>Mini pile</span></label>
+      <label><input type="radio" name="k" value="panel beton"><span>Panel beton</span></label>
+      <label><input type="radio" name="k" value="konstruksi umum"><span>Konstruksi umum</span></label>
+    </div></fieldset>
+    <div><label class="t" for="lok">Lokasi proyek</label><input type="text" id="lok" required autocomplete="off"></div>
+    <p id="pesan"></p>
+    <button class="btn">Kirim lewat WhatsApp</button>
+  </form>
+</div></section>
+</main>
+
+<footer id="kontak"><div class="wrap foot">
+  <div><h3>Demang Lebar Daun</h3><p>Jalan Kancil Putih V, Perumahan Kencana Hati No. 1, Demang Lebar Daun, Palembang, Sumatera Selatan</p></div>
+  <div><h3>Sako</h3><p>Jalan Sematang Borang, Komp. Palem Hijau Blok B5, Sako, Palembang, Sumatera Selatan</p></div>
+  <div><h3>Hubungi kami</h3><a href="tel:+627115700758">0711-570-0758</a><br><a href="tel:+6281958042555">0819-5804-2555</a><br><a href="tel:+627115564409">0711-556-4409</a><br><a href="mailto:tuspatijaya@gmail.com">tuspatijaya@gmail.com</a></div>
+</div></footer>
+<div id="note" role="status"></div>
+
+<script>
+const DEMO=true, WA='6281958042555'; // pastikan nomor ini aktif di WhatsApp sebelum DEMO=false
+const $=id=>document.getElementById(id);
+'Naga Pesona Cemerlang|Jaya Andalas Prima|Eka Paksi Sejati|Sriwijaya Palm Oil|Cipta Lestari Sawit|Selatan Agro Makmur Lestari|Mitra Pratama Multi Sukses|Inti Agro Makmur|Bangka Cakra|Prima Sawit Teknik Berjaya|Patra Drilling Contractor|Paesa Pasindo Engineering|Sri Lingga Indonesia|Bumi Mekar Hijau|Borobudur Bangun Jaya|Anita Jaya|Imako|Servo|Sinar Bahagia|Gelumbang Agro Sentosa|Jaya Beton|Elco Prima Sejahtera|Karyatama Saviera|Pegadaian|Selaras Simpati Nusantara|Sima Trans Indonesia|Demikon|Wina Prima Citra'
+  .split('|').forEach(n=>{const li=document.createElement('li');li.textContent='PT '+n;$('klien').append(li)});
+let t;
+function info(){$('note').textContent='Ini masih konsep, jadi tombol kontak belum aktif.';clearTimeout(t);t=setTimeout(()=>$('note').textContent='',4000)}
+const teks=()=>`Halo Tuspati Jaya, saya ingin meminta penawaran untuk ${document.querySelector('[name=k]:checked').value} di ${$('lok').value.trim()||'(lokasi proyek)'}.`;
+const tulis=()=>$('pesan').textContent=teks();
+$('form').addEventListener('input',tulis);tulis();
+$('form').addEventListener('submit',e=>{e.preventDefault();DEMO?info():location.href=`https://wa.me/${WA}?text=${encodeURIComponent(teks())}`});
+if(DEMO)document.querySelectorAll('a[href^="tel:"],a[href^="mailto:"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();info()}));
+</script>
+</body>
+</html>
